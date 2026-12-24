@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novedades | DIAR Diseño Arquitectónico</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/navegacion.css">
+    <link rel="stylesheet" href="css/videos.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/moviladapter.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="top-bar">
+            <div class="container top-bar-content">
+                <a href="novedades.html">Novedades</a>
+                <span class="separator">|</span>
+                <a href="servicios.html">Proyectos en Guatemala</a>
+                <span class="separator">|</span>
+                <a href="contacto.html">Contáctanos</a>
+            </div>
+        </div>
+        <nav class="main-nav">
+            <div class="container nav-content">
+                <a href="index.html" class="brand-logo"><img src="multimedia/videos/imagenes/logo (1).png" alt="DIAR"></a>
+                <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+                <div class="nav-links">
+                    <ul class="nav-left">
+                        <li><a href="servicios.html#estructuras">Estructuras</a></li>
+                        <li><a href="servicios.html#montajes">Montajes</a></li>
+                        <li><a href="servicios.html#rotulacion">Rotulación</a></li>
+                        <li><a href="servicios.html#diseno">Diseño</a></li>
+                    </ul>
+                    <ul class="nav-right">
+                        <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                        <li><a href="servicios.html">Servicios y Valor Añadido</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="section-padding" style="padding-top: 130px;">
+        <div class="container">
+            <h1>Novedades y Obras Recientes</h1>
+            <p>Avances de montaje, recorridos con dron y testimonios de clientes en Guatemala.</p>
+
+            <div class="grid-cards">
+                <article class="card">
+                    <video controls preload="metadata" poster="assets/images/obra-oakland.jpg">
+                        <source src="assets/videos/montaje-estructuras.mp4" type="video/mp4">
+                    </video>
+                    <h3>Estructura metálica — Oakland Place</h3>
+                    <p>Fabricación, transporte y montaje en horario controlado.</p>
+                </article>
+
+                <article class="card">
+                    <video controls preload="metadata" poster="assets/images/obra-liberacion.jpg">
+                        <source src="assets/videos/testimonio-clientes.mp4" type="video/mp4">
+                    </video>
+                    <h3>Rótulo corporativo — Blvd. Liberación</h3>
+                    <p>Instalación en altura con señalización de alta visibilidad.</p>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/video-player.js"></script>
+</body>
+</html>

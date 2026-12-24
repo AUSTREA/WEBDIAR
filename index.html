@@ -4,17 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- 1. TÍTULO EN AZUL QUE SALE EN GOOGLE -->
-    <title>DIAR |Diseño Arquitectónico</title>
-
-    <!-- 2. TEXTO GRIS (DESCRIPCIÓN) QUE SALE DEBAJO DEL TÍTULO -->
+    <title>DIAR | Diseño Arquitectónico</title>
     <meta name="description" content="DIAR es un estudio de diseño arquitectónico en Guatemala. Creamos espacios modernos, funcionales e innovadores para proyectos residenciales y comerciales.">
+    <link rel="icon" type="image/png" href="multimedia/videos/imagenes/logodiar.jpeg">
+    <link rel="apple-touch-icon" href="multimedia/videos/imagenes/logodiar.jpeg">
 
-    <!-- 3. LOGO REDONDO (FAVICON) QUE SALE JUNTO AL ENLACE -->
-    <link rel="icon" type="image/png" href="logo.png">
-    <link rel="apple-touch-icon" href="logo.png">
-
-    <!-- 4. NOMBRE DEL SITIO QUE SALE ARRIBA DEL ENLACE EN GOOGLE -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -25,15 +19,99 @@
     }
     </script>
 
-    <!-- Para que al compartir el enlace en WhatsApp o Facebook se vea con tu logo -->
     <meta property="og:title" content="DIAR | Diseño Arquitectónico en Guatemala">
     <meta property="og:description" content="Creamos espacios modernos, funcionales e innovadores en Guatemala.">
-    <meta property="og:image" content="logo.png">
+    <meta property="og:image" content="multimedia/videos/imagenes/logo (1).png">
     <meta property="og:url" content="https://diar.com.gt/">
     <meta property="og:type" content="website">
+
+    <!-- Estilos CSS actualizados a tus archivos -->
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/navegacion.css">
+    <link rel="stylesheet" href="css/videos.css">
+    <link rel="stylesheet" href="css/componentes.css">
+    <link rel="stylesheet" href="css/moviladapter.css">
 </head>
 <body>
-    <h1>DIAR</h1>
-    <p>Diseño Arquitectónico en Guatemala</p>
+
+    <!-- HEADER DOBLE ESTILO CORPORATIVO -->
+    <header class="site-header">
+        <!-- Barra superior -->
+        <div class="top-bar">
+            <div class="container top-bar-content">
+                <a href="novedades.html">Novedades</a>
+                <span class="separator">|</span>
+                <a href="servicios.html">Proyectos en Guatemala</a>
+                <span class="separator">|</span>
+                <a href="contacto.html">Contáctanos</a>
+            </div>
+        </div>
+
+        <!-- Barra principal -->
+        <nav class="main-nav">
+            <div class="container nav-content">
+                <a href="index.html" class="brand-logo">
+                    <img src="multimedia/videos/imagenes/logo (1).png" alt="DIAR Diseño Arquitectónico">
+                </a>
+
+                <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+
+                <div class="nav-links">
+                    <ul class="nav-left">
+                        <li><a href="servicios.html#estructuras">Estructuras</a></li>
+                        <li><a href="servicios.html#montajes">Montajes</a></li>
+                        <li><a href="servicios.html#rotulacion">Rotulación</a></li>
+                        <li><a href="servicios.html#diseno">Diseño</a></li>
+                    </ul>
+                    <ul class="nav-right">
+                        <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+                        <li><a href="servicios.html">Servicios y Valor Añadido</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO CON VIDEO DE FONDO -->
+    <main>
+        <section class="hero-video-section">
+            <video autoplay muted loop playsinline class="hero-bg-video" poster="assets/images/hero-poster.jpg">
+                <source src="assets/videos/intro-hero.mp4" type="video/mp4">
+            </video>
+
+            <!-- Capa oscura para legibilidad -->
+            <div class="hero-overlay"></div>
+
+            <!-- Contenido central -->
+            <div class="hero-content">
+                <h1>DIAR Diseño Arquitectónico</h1>
+                <p>Estructuras Metálicas, Montajes y Rotulación Profesional en Guatemala</p>
+
+                <div class="hero-buttons">
+                    <a href="https://wa.me/50200000000" target="_blank" rel="noopener" class="btn-hero">
+                        Contacta un asesor
+                    </a>
+                    <a href="contacto.html" class="btn-hero">
+                        Envíanos un correo
+                    </a>
+                </div>
+            </div>
+
+            <!-- Botón de bajar -->
+            <a href="#resumen" class="scroll-down-btn" aria-label="Bajar a la siguiente sección">
+                &#9662;
+            </a>
+        </section>
+
+        <!-- Siguiente sección de ejemplo -->
+        <section id="resumen" class="container section-padding">
+            <h2>Nuestras Soluciones</h2>
+            <p>Aquí van las tarjetas de servicios o novedades.</p>
+        </section>
+    </main>
+
+    <!-- Scripts JS -->
+    <script src="js/main.js"></script>
+    <script src="js/video-player.js"></script>
 </body>
 </html>
